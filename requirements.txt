@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+fairlearn
+joblib
+matplotlib
+plotly
+streamlit
+nbformat
+nbconvert
+ipykernel
+reportlab
+python-pptx
+pymupdf
