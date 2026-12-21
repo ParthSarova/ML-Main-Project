@@ -140,7 +140,7 @@ title_bar = Table([[Paragraph("<font size=9 color='#BFD9D9'>MACHINE LEARNING FUN
 title_bar.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), NAVY), ("LEFTPADDING", (0, 0), (-1, -1), 14),
                                ("TOPPADDING", (0, 0), (-1, -1), 16), ("BOTTOMPADDING", (0, 0), (-1, -1), 16)]))
 story += [title_bar, Spacer(1, 6),
-          P("<font color='#5B6577' size=8.5>B.Tech CSE 2025–29 · Semester III · Prepared by: ____________________ · Roll no.: __________</font>"),
+          P("<font color='#5B6577' size=8.5>B.Tech CSE 2025–29 · Semester III · Prepared by: Parth Sarova · Roll no.: 150096725019</font>"),
           Spacer(1, 4)]
 
 story.append(P("Executive summary", h1))

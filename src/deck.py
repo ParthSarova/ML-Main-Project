@@ -129,7 +129,7 @@ text(s, Inches(0.95), Inches(2.15), Inches(11.5), Inches(1.8), "Is our hiring mo
 text(s, Inches(0.95), Inches(3.55), Inches(11), Inches(1), "A fairness audit of a resume-screening model, and what we should change",
      size=22, color=RGBColor.from_string("DDE3EA"))
 text(s, Inches(0.95), Inches(5.6), Inches(11), Inches(0.9),
-     [[("Presented by: ______________________", {})], [("B.Tech CSE 2025–29 · Semester III", {"size": 14, "color": RGBColor.from_string("9AA5B5")})]],
+     [[("Presented by: Parth Sarova · Roll no. 150096725019", {})], [("B.Tech CSE 2025–29 · Semester III", {"size": 14, "color": RGBColor.from_string("9AA5B5")})]],
      size=16, color=WHITE)
 notes(s, "Open with the question in plain words. Today we look at a resume-screening model that shortlists far fewer women for "
          "technical roles. I'll show why it happens, how we measured it, and what we recommend. One honesty point: no dataset was "
